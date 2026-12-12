@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "owasp-asi-goal-hijack-guard"
+version = "0.1.0"
+description = "OWASP ASI01 indirect prompt-injection and goal-hijack analyzer scanning untrusted retrieved documents and tool outputs for imperative role-overrides, hidden instructions, delimiter spoofing, and exfiltration directives"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+owasp-asi-goal-hijack-guard = "owasp_asi_goal_hijack_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["owasp_asi_goal_hijack_guard*"]
